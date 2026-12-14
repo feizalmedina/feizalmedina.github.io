@@ -113,6 +113,15 @@ const DATA = {
 
   proj: [
     {
+      tag: 'Python & Automation · Agu 2026', title: 'Smart Sales Monitoring System — Telegram Bot', org: 'PT Telekomunikasi Indonesia — Witel Priangan Timur', date: 'Agu 2026', img: 'assets/TelkomBot-1.jpg', label: 'Screenshot Telegram Bot Telkom',
+      imgs: ['assets/TelkomBot-1.jpg', 'assets/TelkomBot-2.jpg'],
+      short: 'Bot Telegram otomatis untuk monitoring sales & validasi 2.000 data sekolah/ODP se-Witel Priangan Timur.',
+      details: [
+        'Membangun sistem monitoring aktivitas sales dan kunjungan sekolah berbasis Python Telegram Bot yang dapat diakses oleh seluruh unit di wilayah Witel Priangan Timur.',
+        'Mengintegrasikan pelacakan lokasi ODP berbasis radius, konfirmasi kunjungan sekolah, validasi 2.000 data sekolah/ODP, serta ekspor rekap otomatis ke Excel.'
+      ]
+    },
+    {
       tag: 'Full-Stack · Des 2026', title: 'DompetHarian — Daily Expense Tracker', org: 'Full-Stack Developer', date: 'Des 2026', img: 'assets/DompetHarian-1.jpg', label: 'Screenshot DompetHarian',
       imgs: ['assets/DompetHarian-1.jpg', 'assets/DompetHarian-2.jpg'],
       short: 'Aplikasi keuangan multi-dompet dengan 12+ endpoint API & respons instan 0ms.',
