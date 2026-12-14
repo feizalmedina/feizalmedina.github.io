@@ -128,7 +128,7 @@ const DATA = {
       details: [
         'Mengembangkan sistem pengelolaan ketersediaan armada, pemesanan pelanggan, dan riwayat penyewaan kendaraan secara terpusat.',
         'Di-deploy secara permanen di cloud untuk operasional dan demonstrasi langsung 24/7.'
-      ], url: 'https://GANTI-DENGAN-URL-FLEETFLOW.up.railway.app/'
+      ], url: 'https://URL-ASLI-FLEETFLOW.up.railway.app/'
     },
     {
       tag: 'Full-Stack · 2026', title: 'TheBoysBarbershop — Booking & Service Web', org: 'Full-Stack Developer', date: '2026', img: 'assets/TheBoysBarbershop-1.jpg', label: 'Screenshot TheBoysBarbershop',
@@ -137,7 +137,7 @@ const DATA = {
       details: [
         'Membangun platform reservasi layanan barbershop berbasis web yang responsif dan mudah diakses dari perangkat mobile maupun desktop.',
         'Di-deploy secara online 24/7 untuk memudahkan pelanggan melihat layanan dan melakukan pemesanan jadwal.'
-      ], url: 'https://GANTI-DENGAN-URL-THEBOYSBARBERSHOP.up.railway.app/'
+      ], url: 'https://URL-ASLI-THEBOYSBARBERSHOP.up.railway.app/'
     },
     {
       tag: 'Solo Project · Jan 2026', title: 'E-Commerce Platform', org: 'Solo Web Developer', date: 'Jan 2026', img: 'assets/Abon 32.jpg', label: 'Screenshot abon32official.com',
