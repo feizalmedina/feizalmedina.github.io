@@ -119,7 +119,7 @@ const DATA = {
       details: [
         'Membangun 12+ endpoint REST API dengan transaksi atomik (ACID) untuk akurasi saldo 100% di multi-dompet.',
         'Menerapkan dual-database (SQLite & PostgreSQL), enkripsi HMAC-SHA256, serta Optimistic UI dengan respons 0ms.'
-      ], url: 'https://dompet-harian-lac.vercel.app/', urlLabel: 'Live DompetHarian'
+      ], url: 'https://dompet-harian-lac.vercel.app/', urlLabel: 'Live DompetHarian', urlLabel: 'Live DompetHarian'
     },
     {
       tag: 'Full-Stack · 2026', title: 'FleetFlow — Car Rental Management', org: 'Full-Stack Developer', date: '2026', img: 'assets/FleetFlow-1.jpg', label: 'Screenshot FleetFlow',
@@ -128,7 +128,7 @@ const DATA = {
       details: [
         'Mengembangkan 4 modul inti (armada, reservasi, pelanggan, dan laporan transaksi) dalam satu dashboard terpusat.',
         'Mengotomatiskan validasi jadwal sewa untuk mencegah bentrok unit dan mempercepat pencatatan transaksi.'
-      ], url: 'https://fleet-rental-system-production.up.railway.app/', urlLabel: 'Live FleetFlow'
+      ], url: 'https://fleet-rental-system-production.up.railway.app/', urlLabel: 'Live FleetFlow', urlLabel: 'Live FleetFlow'
     },
     {
       tag: 'Full-Stack · 2026', title: 'TheBoysBarbershop — Booking & Service Web', org: 'Full-Stack Developer', date: '2026', img: 'assets/TheBoysBarbershop-1.jpg', label: 'Screenshot TheBoysBarbershop',
@@ -137,7 +137,7 @@ const DATA = {
       details: [
         'Merancang alur booking online 3 langkah (pilih layanan, kapster, dan slot waktu) dengan tampilan responsif.',
         'Menyediakan manajemen antrean dan katalog gaya rambut untuk mengurangi waktu tunggu pelanggan di lokasi.'
-      ], url: 'https://theboysbarbers-production.up.railway.app/', urlLabel: 'Live TheBoysBarbershop'
+      ], url: 'https://theboysbarbers-production.up.railway.app/', urlLabel: 'Live TheBoysBarbershop', urlLabel: 'Live TheBoysBarbershop'
     },
     {
       tag: 'Solo Project · Jan 2026', title: 'E-Commerce Platform', org: 'Solo Web Developer', date: 'Jan 2026', img: 'assets/Abon 32.jpg', label: 'Screenshot abon32official.com',
