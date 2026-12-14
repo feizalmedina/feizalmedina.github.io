@@ -1,3 +1,80 @@
+
+  /* ===== BILINGUAL (IND / ENG) ===== */
+  let currentLang = localStorage.getItem('porto_lang') || 'id';
+  const ORIG_UI = {
+    nav: [...document.querySelectorAll('.nav-links a')].map(a => a.textContent),
+    hireMe: document.querySelector('.nav-cta').textContent,
+    badge1: document.querySelector('.badge.b1').lastChild.textContent,
+    badge2: document.querySelector('.badge.b2').textContent,
+    heroDesc: document.querySelector('.hero-desc').innerHTML,
+    btnProj: document.querySelector('.hero .btn.primary').textContent,
+    btnContact: document.querySelectorAll('.hero .btn')[1].textContent,
+    techLabel: document.querySelector('#teknologi .sec-label').textContent,
+    aboutLabel: document.querySelectorAll('#softskills .sec-label')[0].textContent,
+    aboutParas: [...document.querySelectorAll('.about-text p')].map(p => p.textContent),
+    softLabel: document.querySelectorAll('#softskills .sec-label')[1].textContent,
+    softSkills: [...document.querySelectorAll('.soft span')].map(s => s.textContent),
+    histLabel: document.querySelector('#riwayat .sec-label').textContent,
+    histTitle: document.querySelector('#riwayat .sec-title').textContent,
+    histSub: document.querySelector('#riwayat > .container > p.muted').textContent,
+    tabs: {
+      work: document.querySelector('.tab[data-tab="work"]').textContent,
+      edu: document.querySelector('.tab[data-tab="edu"]').textContent,
+      org: document.querySelector('.tab[data-tab="org"]').textContent,
+      cert: document.querySelector('.tab[data-tab="cert"]').textContent
+    },
+    projLabel: document.querySelector('#proyek .sec-label').textContent,
+    projTitle: document.querySelector('#proyek .sec-title').textContent,
+    projSub: document.querySelector('#proyek > .container > p.muted').textContent,
+    contactLabel: document.querySelector('#kontak .sec-label').textContent,
+    contactDesc: document.querySelector('#kontak .contact > p').textContent,
+    sendEmail: document.querySelector('#kontak .btn.primary').lastChild.textContent
+  };
+
+  function getItem(k, i) {
+    const base = DATA[k][i];
+    if (currentLang === 'en' && window.I18N_EN && I18N_EN.data[k] && I18N_EN.data[k][i]) {
+      return Object.assign({}, base, I18N_EN.data[k][i]);
+    }
+    return base;
+  }
+
+  function applyLang(lang) {
+    currentLang = (lang === 'en') ? 'en' : 'id';
+    localStorage.setItem('porto_lang', currentLang);
+    document.documentElement.lang = currentLang;
+    document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === currentLang));
+
+    const t = (currentLang === 'en' && window.I18N_EN) ? I18N_EN.ui : ORIG_UI;
+    document.querySelectorAll('.nav-links a').forEach((a, idx) => { if (t.nav[idx]) a.textContent = t.nav[idx]; });
+    document.querySelector('.nav-cta').textContent = t.hireMe;
+    document.querySelector('.badge.b1').lastChild.textContent = t.badge1;
+    document.querySelector('.badge.b2').textContent = t.badge2;
+    document.querySelector('.hero-desc').innerHTML = t.heroDesc;
+    document.querySelector('.hero .btn.primary').textContent = t.btnProj;
+    document.querySelectorAll('.hero .btn')[1].textContent = t.btnContact;
+    document.querySelector('#teknologi .sec-label').textContent = t.techLabel;
+    document.querySelectorAll('#softskills .sec-label')[0].textContent = t.aboutLabel;
+    document.querySelectorAll('.about-text p').forEach((p, idx) => { if (t.aboutParas[idx]) p.textContent = t.aboutParas[idx]; });
+    document.querySelectorAll('#softskills .sec-label')[1].textContent = t.softLabel;
+    document.querySelectorAll('.soft span').forEach((s, idx) => { if (t.softSkills[idx]) s.textContent = t.softSkills[idx]; });
+    document.querySelector('#riwayat .sec-label').textContent = t.histLabel;
+    document.querySelector('#riwayat .sec-title').textContent = t.histTitle;
+    document.querySelector('#riwayat > .container > p.muted').textContent = t.histSub;
+    ['work', 'edu', 'org', 'cert'].forEach(k => {
+      document.querySelector('.tab[data-tab="' + k + '"]').textContent = t.tabs[k];
+    });
+    document.querySelector('#proyek .sec-label').textContent = t.projLabel;
+    document.querySelector('#proyek .sec-title').textContent = t.projTitle;
+    document.querySelector('#proyek > .container > p.muted').textContent = t.projSub;
+    document.querySelector('#kontak .sec-label').textContent = t.contactLabel;
+    document.querySelector('#kontak .contact > p').textContent = t.contactDesc;
+    document.querySelector('#kontak .btn.primary').lastChild.textContent = t.sendEmail;
+
+    renderAll();
+    document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+  }
+  
 /* ===== RENDER ===== */
   const esc = s => String(s ?? '');
    function imgBox(it) {
@@ -5,8 +82,8 @@
   }
   function linkHtml(it) {
     if (it.url) return `<a class="link" href="${it.url}" target="_blank" rel="noopener">${esc(it.urlLabel) || it.url.replace(/^https?:\/\//, '')} ↗</a>`;
-    if (it.link) return `<a class="link" href="${it.link}" target="_blank" rel="noopener">${it.linkLabel || 'Lihat'} ↗</a>`;
-    if (it.url === '') return `<div class="link none">URL belum diisi</div>`;
+    if (it.link) { const lbl = (currentLang === 'en' && it.linkLabel === 'Lihat Sertifikat') ? 'View Certificate' : (it.linkLabel || (currentLang === 'en' ? 'View' : 'Lihat')); return `<a class="link" href="${it.link}" target="_blank" rel="noopener">${lbl} ↗</a>`; }
+    if (it.url === '') return `<div class="link none">${currentLang === 'en' ? 'URL not provided' : 'URL belum diisi'}</div>`;
     return '';
   }
   function cardHtml(it, k, i) {
@@ -20,15 +97,15 @@
       <p class="short">${esc(it.short)}</p>
       ${linkHtml(it) ? `<div>${linkHtml(it)}</div>` : ''}
       ${hasMore ? `<div class="more">${more}</div>
-      <button class="more-btn">Show more</button>` : ''}
+      <button class="more-btn">${currentLang === 'en' ? 'Show more' : 'Show more'}</button>` : ''}
       
     </article>`;
   }
   function renderAll() {
     ['work', 'edu', 'org', 'cert'].forEach(k => {
-      document.getElementById(k).innerHTML = DATA[k].map((it, i) => cardHtml(it, k, i)).join('');
+      document.getElementById(k).innerHTML = DATA[k].map((_, i) => cardHtml(getItem(k, i), k, i)).join('');
     });
-    document.getElementById('proj').innerHTML = DATA.proj.map((it, i) => cardHtml(it, 'proj', i)).join('');
+    document.getElementById('proj').innerHTML = DATA.proj.map((_, i) => cardHtml(getItem('proj', i), 'proj', i)).join('');
   }
   renderAll();
   document.getElementById('track').innerHTML += document.getElementById('track').innerHTML;
@@ -116,6 +193,8 @@
   function closeModal() { modal.classList.remove('on'); }
 
   document.addEventListener('click', e => {
+    const langBtn = e.target.closest('.lang-btn');
+    if (langBtn) { applyLang(langBtn.dataset.lang); return; }
     // Slider foto di popup
     const sl = e.target.closest('.slider');
     if (sl) {
@@ -170,14 +249,14 @@
     // Klik foto di kartu: buka tampilan penuh (lightbox)
     const cardImg = e.target.closest('.card[data-k] .img img');
     if (cardImg) {
-      const it = DATA[cardImg.closest('.card').dataset.k][cardImg.closest('.card').dataset.i];
+      const it = getItem(cardImg.closest('.card').dataset.k, cardImg.closest('.card').dataset.i);
       const list = it.imgs && it.imgs.length ? it.imgs : [it.img];
       openLightbox(list, Math.max(0, list.indexOf(it.img)), it.title);
       return;
     }
     // Klik kartu: tampilkan popup detail
     const card = e.target.closest('.card[data-k]');
-    if (card) { openModal(DATA[card.dataset.k][card.dataset.i], card.dataset.k); return; }
+    if (card) { openModal(getItem(card.dataset.k, card.dataset.i), card.dataset.k); return; }
     // Tutup popup
     if (e.target === modal || e.target.closest('.close')) closeModal();
   });
@@ -232,3 +311,5 @@
     clearTimeout(hideT);
     hideT = setTimeout(() => navEl.classList.remove('nav-hide'), 250);
   }, { passive: true });
+
+  if (currentLang === 'en') applyLang('en');

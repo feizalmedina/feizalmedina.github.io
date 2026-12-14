@@ -1776,3 +1776,24 @@ nav { will-change: transform; }
   .soft span, .track span { font-size: .84rem; padding: .48rem .9rem; }
   .contact .btn-row .btn { width: 100%; justify-content: center; }
 }
+/* ===== LANGUAGE SWITCHER (IND / ENG) ===== */
+.nav-actions { display: flex; align-items: center; gap: 0.65rem; }
+.lang-switch {
+  display: inline-flex; align-items: center;
+  border: 1px solid rgba(128, 128, 128, 0.28);
+  border-radius: 999px; padding: 2px;
+  background: rgba(128, 128, 128, 0.06);
+}
+.lang-btn {
+  border: 0; background: transparent; color: inherit;
+  font-size: 0.72rem; font-weight: 600; letter-spacing: 0.04em;
+  padding: 0.28rem 0.58rem; border-radius: 999px; cursor: pointer;
+  opacity: 0.6; transition: all 0.2s ease;
+}
+.lang-btn:hover { opacity: 0.95; }
+.lang-btn.active {
+  background: #111; color: #fff; opacity: 1;
+}
+@media (prefers-color-scheme: dark) {
+  .lang-btn.active { background: #fff; color: #111; }
+}
