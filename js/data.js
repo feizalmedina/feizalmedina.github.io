@@ -119,7 +119,7 @@ const DATA = {
       details: [
         'Membangun REST API Node.js & Express dengan transaksi database atomik (ACID) untuk menjaga presisi saldo Rupiah antar-dompet.',
         'Menerapkan dual-mode database (SQLite lokal & Neon PostgreSQL cloud), autentikasi token HMAC-SHA256, serta Optimistic UI (0ms feedback).'
-      ], url: 'https://dompet-harian-lac.vercel.app/'
+      ], url: 'https://dompet-harian-lac.vercel.app/', urlLabel: 'Live DompetHarian'
     },
     {
       tag: 'Full-Stack · 2026', title: 'FleetFlow — Car Rental Management', org: 'Full-Stack Developer', date: '2026', img: 'assets/FleetFlow-1.jpg', label: 'Screenshot FleetFlow',
@@ -128,7 +128,7 @@ const DATA = {
       details: [
         'Mengembangkan sistem pengelolaan ketersediaan armada, pemesanan pelanggan, dan riwayat penyewaan kendaraan secara terpusat.',
         'Di-deploy secara permanen di cloud untuk operasional dan demonstrasi langsung 24/7.'
-      ], url: 'https://fleet-rental-system-production.up.railway.app/'
+      ], url: 'https://fleet-rental-system-production.up.railway.app/', urlLabel: 'Live FleetFlow'
     },
     {
       tag: 'Full-Stack · 2026', title: 'TheBoysBarbershop — Booking & Service Web', org: 'Full-Stack Developer', date: '2026', img: 'assets/TheBoysBarbershop-1.jpg', label: 'Screenshot TheBoysBarbershop',
@@ -137,7 +137,7 @@ const DATA = {
       details: [
         'Membangun platform reservasi layanan barbershop berbasis web yang responsif dan mudah diakses dari perangkat mobile maupun desktop.',
         'Di-deploy secara online 24/7 untuk memudahkan pelanggan melihat layanan dan melakukan pemesanan jadwal.'
-      ], url: 'https://theboysbarbers-production.up.railway.app/'
+      ], url: 'https://theboysbarbers-production.up.railway.app/', urlLabel: 'Live TheBoysBarbershop'
     },
     {
       tag: 'Solo Project · Jan 2026', title: 'E-Commerce Platform', org: 'Solo Web Developer', date: 'Jan 2026', img: 'assets/Abon 32.jpg', label: 'Screenshot abon32official.com',
