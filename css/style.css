@@ -1797,3 +1797,15 @@ nav { will-change: transform; }
 @media (prefers-color-scheme: dark) {
   .lang-btn.active { background: #fff; color: #111; }
 }
+
+
+/* ===== RATA KANAN-KIRI (JUSTIFY) TAMPILAN HANDPHONE ===== */
+@media (max-width: 768px) {
+  .hero-desc,
+  .about-text p {
+    text-align: justify !important;
+    text-justify: inter-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+}
