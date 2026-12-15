@@ -113,6 +113,22 @@ const DATA = {
 
   proj: [
     {
+      tag: 'Fullstack Web',
+      title: 'BrewCore POS — Coffee Shop Cashier & Inventory System',
+      org: 'Node.js · Express.js · Vanilla JS',
+      date: '2026',
+      img: 'assets/brewcore-1.jpg',
+      label: 'Antarmuka BrewCore POS',
+      imgs: ['assets/brewcore-1.jpg', 'assets/brewcore-2.jpg', 'assets/brewcore-3.jpg'],
+      codeUrl: 'https://github.com/feizalmedina/brewcore-pos',
+      short: 'Sistem kasir dan manajemen inventori kedai kopi dengan validasi stok atomik, catatan barista, dan ekspor laporan shift CSV.',
+      details: [
+        'Merancang antarmuka 3-panel operasional (Kasir, Daftar Menu & Inventori, dan Riwayat Transaksi) dengan kalkulasi otomatis diskon promo, PPN 10%, serta cetak ulang struk digital.',
+        'Mengimplementasikan validasi stok atomik (all-or-nothing) pada REST API Express.js untuk mencegah inkonsistensi stok saat transaksi paralel.',
+        'Menyertakan CRUD katalog menu penuh, rekap pendapatan shift Tunai vs QRIS, ekspor laporan .CSV, serta automated API integration testing menggunakan node:test.'
+      ]
+    },
+    {
       tag: 'Python & Automation · Agu 2026', title: 'Smart Sales Monitoring System — Telegram Bot', org: 'PT Telekomunikasi Indonesia — Witel Priangan Timur', date: 'Agu 2026', img: 'assets/TelkomBot-1.jpg', label: 'Screenshot Telegram Bot Telkom',
       imgs: ['assets/TelkomBot-1.jpg', 'assets/TelkomBot-2.jpg'],
       short: 'Bot Telegram otomatis untuk monitoring sales & validasi 2.000 data sekolah/ODP se-Witel Priangan Timur.',

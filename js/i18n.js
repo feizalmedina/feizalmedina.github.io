@@ -191,6 +191,18 @@ window.I18N_EN = {
       }
     ],
     proj: [
+    {
+      tag: 'Fullstack Web',
+      title: 'BrewCore POS — Coffee Shop Cashier & Inventory System',
+      org: 'Node.js · Express.js · Vanilla JS',
+      date: '2026',
+      short: 'Coffee shop point-of-sale and inventory system featuring atomic stock validation, barista notes, and CSV shift reporting.',
+      details: [
+        'Designed a 3-view operational interface (Cashier, Menu & Inventory, and Transaction History) with automated promo discount, 10% tax calculation, and digital receipt printing.',
+        'Implemented atomic stock validation (all-or-nothing) on Express.js REST APIs to prevent inventory race conditions during checkout.',
+        'Built full menu CRUD management, Cash vs. QRIS shift reconciliation, .CSV report export, and automated API integration tests via node:test.'
+      ]
+    },
       {
         tag: 'Python & Automation · Aug 2026',
         title: 'Smart Sales Monitoring System — Telegram Bot',
