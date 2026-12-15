@@ -1799,10 +1799,14 @@ nav { will-change: transform; }
 }
 
 
-/* ===== RATA KANAN-KIRI (JUSTIFY) TAMPILAN HANDPHONE ===== */
+/* ===== RATA KANAN-KIRI (JUSTIFY) ===== */
+.about-text p {
+  text-align: justify !important;
+  text-justify: inter-word;
+}
+
 @media (max-width: 768px) {
-  .hero-desc,
-  .about-text p {
+  .hero-desc {
     text-align: justify !important;
     text-justify: inter-word;
     -webkit-hyphens: auto;
