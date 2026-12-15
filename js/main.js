@@ -81,8 +81,17 @@
     return `<div class="img${it.small ? ' small' : ''}">${it.img ? `<img src="${it.img}" alt="${esc(it.title)}">` : esc(it.label || 'Gambar')}</div>`;
   }
   function linkHtml(it) {
-    if (it.url) return `<a class="link" href="${it.url}" target="_blank" rel="noopener">${esc(it.urlLabel) || it.url.replace(/^https?:\/\//, '')} ↗</a>`;
-    if (it.link) { const lbl = (currentLang === 'en' && it.linkLabel === 'Lihat Sertifikat') ? 'View Certificate' : (it.linkLabel || (currentLang === 'en' ? 'View' : 'Lihat')); return `<a class="link" href="${it.link}" target="_blank" rel="noopener">${lbl} ↗</a>`; }
+    const links = [];
+    if (it.url) links.push(`<a class="link" href="${it.url}" target="_blank" rel="noopener">${esc(it.urlLabel) || it.url.replace(/^https?:\/\//, '')} ↗</a>`);
+    if (it.codeUrl) {
+      const codeLbl = currentLang === 'en' ? 'View Code' : 'Lihat Kode';
+      links.push(`<a class="link" href="${it.codeUrl}" target="_blank" rel="noopener">${codeLbl} ↗</a>`);
+    }
+    if (it.link) {
+      const lbl = (currentLang === 'en' && it.linkLabel === 'Lihat Sertifikat') ? 'View Certificate' : (it.linkLabel || (currentLang === 'en' ? 'View' : 'Lihat'));
+      links.push(`<a class="link" href="${it.link}" target="_blank" rel="noopener">${lbl} ↗</a>`);
+    }
+    if (links.length) return `<div style="display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;">${links.join('')}</div>`;
     if (it.url === '') return `<div class="link none">${currentLang === 'en' ? 'URL not provided' : 'URL belum diisi'}</div>`;
     return '';
   }
