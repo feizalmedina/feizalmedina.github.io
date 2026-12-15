@@ -322,3 +322,30 @@
   }, { passive: true });
 
   if (currentLang === 'en') applyLang('en');
+
+
+  /* ===== SMOOTH SCROLL (LENIS) ===== */
+  if (typeof Lenis !== "undefined") {
+    const lenis = new Lenis({
+      duration: 1.15,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      smoothWheel: true,
+      autoRaf: true
+    });
+
+    const modalEl = document.getElementById("modal");
+    if (modalEl) modalEl.setAttribute("data-lenis-prevent", "");
+
+    document.querySelectorAll("a[href^=\"#\"]").forEach((anchor) => {
+      anchor.addEventListener("click", (e) => {
+        const targetId = anchor.getAttribute("href");
+        if (targetId && targetId.length > 1) {
+          const targetEl = document.querySelector(targetId);
+          if (targetEl) {
+            e.preventDefault();
+            lenis.scrollTo(targetEl, { offset: -72 });
+          }
+        }
+      });
+    });
+  }
