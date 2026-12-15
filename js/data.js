@@ -128,7 +128,7 @@ const DATA = {
       details: [
         'Membangun 12+ endpoint REST API dengan transaksi atomik (ACID) untuk akurasi saldo 100% di multi-dompet.',
         'Menerapkan dual-database (SQLite & PostgreSQL), enkripsi HMAC-SHA256, serta Optimistic UI dengan respons 0ms.'
-      ], url: 'https://dompet-harian-lac.vercel.app/', urlLabel: 'Live DompetHarian', urlLabel: 'Live DompetHarian'
+      ], url: 'https://dompet-harian-lac.vercel.app/', urlLabel: 'Live DompetHarian', codeUrl: 'https://github.com/feizalmedina/dompet-harian'
     },
     {
       tag: 'Full-Stack · 2026', title: 'FleetFlow — Car Rental Management', org: 'Full-Stack Developer', date: '2026', img: 'assets/FleetFlow-1.jpg', label: 'Screenshot FleetFlow',
