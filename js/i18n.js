@@ -37,7 +37,7 @@ window.I18N_EN = {
       {
         tag: 'Internship · Jun – Aug 2026',
         title: 'Officer 2 Sales Operation & Customer Care (SOCC)',
-        org: 'PT Telekomunikasi Indonesia — Witel Priangan Timur (Telda Singaparna)',
+        org: 'PT Telekomunikasi Indonesia : Witel Priangan Timur (Telda Singaparna)',
         date: 'June 2 – August 30, 2026',
         short: 'Validated 2,000 school & ODP records and built a Python Telegram Bot monitoring system.',
         details: [
@@ -193,7 +193,7 @@ window.I18N_EN = {
     proj: [
     {
       tag: 'Fullstack Web',
-      title: 'BrewCore POS — Coffee Shop Cashier & Inventory System',
+      title: 'BrewCore POS : Coffee Shop Cashier & Inventory System',
       org: 'Node.js · Express.js · Vanilla JS',
       date: '2026',
       short: 'Coffee shop point-of-sale and inventory system featuring atomic stock validation, barista notes, and CSV shift reporting.',
@@ -205,8 +205,8 @@ window.I18N_EN = {
     },
       {
         tag: 'Python & Automation · Aug 2026',
-        title: 'Smart Sales Monitoring System — Telegram Bot',
-        org: 'PT Telekomunikasi Indonesia — Witel Priangan Timur',
+        title: 'Smart Sales Monitoring System : Telegram Bot',
+        org: 'PT Telekomunikasi Indonesia : Witel Priangan Timur',
         date: 'Aug 2026',
         short: 'Automated Telegram bot for sales monitoring & validation of 2,000 school/ODP records across East Priangan.',
         details: [
@@ -216,7 +216,7 @@ window.I18N_EN = {
       },
       {
         tag: 'Full-Stack · Dec 2026',
-        title: 'DompetHarian — Daily Expense Tracker',
+        title: 'DompetHarian : Daily Expense Tracker',
         org: 'Full-Stack Developer',
         date: 'Dec 2026',
         short: 'Multi-wallet finance app with 12+ REST API endpoints & 0ms Optimistic UI.',
@@ -228,7 +228,7 @@ window.I18N_EN = {
       },
       {
         tag: 'Full-Stack · 2026',
-        title: 'FleetFlow — Car Rental Management',
+        title: 'FleetFlow : Car Rental Management',
         org: 'Full-Stack Developer',
         date: '2026',
         short: 'Car rental operations system with 4 core modules & real-time fleet tracking.',
@@ -240,7 +240,7 @@ window.I18N_EN = {
       },
       {
         tag: 'Full-Stack · 2026',
-        title: 'TheBoysBarbershop — Booking & Service Web',
+        title: 'TheBoysBarbershop : Booking & Service Web',
         org: 'Full-Stack Developer',
         date: '2026',
         short: 'Responsive barbershop reservation platform with service catalog & real-time scheduling.',

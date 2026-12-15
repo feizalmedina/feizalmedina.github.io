@@ -114,7 +114,7 @@ const DATA = {
   proj: [
     {
       tag: 'Fullstack Web',
-      title: 'BrewCore POS — Coffee Shop Cashier & Inventory System',
+      title: 'BrewCore POS : Coffee Shop Cashier & Inventory System',
       org: 'Node.js · Express.js · Vanilla JS',
       date: '2026',
       img: 'assets/brewcore-1.jpg',
@@ -129,7 +129,7 @@ const DATA = {
       ]
     },
     {
-      tag: 'Python & Automation · Agu 2026', title: 'Smart Sales Monitoring System — Telegram Bot', org: 'PT Telekomunikasi Indonesia — Witel Priangan Timur', date: 'Agu 2026', img: 'assets/TelkomBot-1.jpg', label: 'Screenshot Telegram Bot Telkom',
+      tag: 'Python & Automation · Agu 2026', title: 'Smart Sales Monitoring System : Telegram Bot', org: 'PT Telekomunikasi Indonesia : Witel Priangan Timur', date: 'Agu 2026', img: 'assets/TelkomBot-1.jpg', label: 'Screenshot Telegram Bot Telkom',
       imgs: ['assets/TelkomBot-1.jpg', 'assets/TelkomBot-2.jpg'],
       short: 'Bot Telegram otomatis untuk monitoring sales & validasi 2.000 data sekolah/ODP se-Witel Priangan Timur.',
       details: [
@@ -138,7 +138,7 @@ const DATA = {
       ]
     },
     {
-      tag: 'Full-Stack · Des 2026', title: 'DompetHarian — Daily Expense Tracker', org: 'Full-Stack Developer', date: 'Des 2026', img: 'assets/DompetHarian-1.jpg', label: 'Screenshot DompetHarian',
+      tag: 'Full-Stack · Des 2026', title: 'DompetHarian : Daily Expense Tracker', org: 'Full-Stack Developer', date: 'Des 2026', img: 'assets/DompetHarian-1.jpg', label: 'Screenshot DompetHarian',
       imgs: ['assets/DompetHarian-1.jpg', 'assets/DompetHarian-2.jpg'],
       short: 'Aplikasi keuangan multi-dompet dengan 12+ endpoint API & respons instan 0ms.',
       details: [
@@ -147,7 +147,7 @@ const DATA = {
       ], url: 'https://dompet-harian-lac.vercel.app/', urlLabel: 'Live DompetHarian', codeUrl: 'https://github.com/feizalmedina/dompet-harian'
     },
     {
-      tag: 'Full-Stack · 2026', title: 'FleetFlow — Car Rental Management', org: 'Full-Stack Developer', date: '2026', img: 'assets/FleetFlow-1.jpg', label: 'Screenshot FleetFlow',
+      tag: 'Full-Stack · 2026', title: 'FleetFlow : Car Rental Management', org: 'Full-Stack Developer', date: '2026', img: 'assets/FleetFlow-1.jpg', label: 'Screenshot FleetFlow',
       imgs: ['assets/FleetFlow-1.jpg', 'assets/FleetFlow-2.jpg'],
       short: 'Sistem manajemen rental mobil dengan 4 modul utama & pelacakan armada real-time.',
       details: [
@@ -156,7 +156,7 @@ const DATA = {
       ], url: 'https://fleet-rental-system-production.up.railway.app/', urlLabel: 'Live FleetFlow', codeUrl: 'https://github.com/feizalmedina/fleet-rental-system'
     },
     {
-      tag: 'Full-Stack · 2026', title: 'TheBoysBarbershop — Booking & Service Web', org: 'Full-Stack Developer', date: '2026', img: 'assets/TheBoysBarbershop-1.jpg', label: 'Screenshot TheBoysBarbershop',
+      tag: 'Full-Stack · 2026', title: 'TheBoysBarbershop : Booking & Service Web', org: 'Full-Stack Developer', date: '2026', img: 'assets/TheBoysBarbershop-1.jpg', label: 'Screenshot TheBoysBarbershop',
       imgs: ['assets/TheBoysBarbershop-1.jpg', 'assets/TheBoysBarbershop-2.jpg'],
       short: 'Platform reservasi barbershop responsif dengan katalog layanan & jadwal real-time.',
       details: [
